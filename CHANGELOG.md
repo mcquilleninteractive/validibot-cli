@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Declare and test support for Python 3.14 and 3.15.
+
+### Changed
+
+- Update locked dependencies to their latest releases, including Typer 0.29,
+  httpx 0.29, and Pydantic 2.14.
+- Pin the `dev` extra's tools (pytest, pytest-cov, Ruff, mypy) to exact
+  versions so local checks match CI.
+
 ## [0.3.2] - 2026-07-29
 
 ### Added
