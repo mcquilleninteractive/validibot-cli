@@ -5,7 +5,7 @@ These models provide type-safe representations of API data with validation.
 """
 
 from datetime import datetime
-from enum import Enum
+from enum import StrEnum
 from typing import Annotated
 
 from pydantic import BaseModel, BeforeValidator, Field
@@ -23,7 +23,7 @@ StrId = Annotated[str, BeforeValidator(_coerce_to_str)]
 OptionalStrId = Annotated[str | None, BeforeValidator(_coerce_to_str)]
 
 
-class ValidationStatus(str, Enum):
+class ValidationStatus(StrEnum):
     """Run status returned by the Validibot API."""
 
     PENDING = "PENDING"
@@ -34,7 +34,7 @@ class ValidationStatus(str, Enum):
     TIMED_OUT = "TIMED_OUT"
 
 
-class ValidationState(str, Enum):
+class ValidationState(StrEnum):
     """Simplified lifecycle state for a validation run."""
 
     PENDING = "PENDING"
@@ -42,7 +42,7 @@ class ValidationState(str, Enum):
     COMPLETED = "COMPLETED"
 
 
-class ValidationResult(str, Enum):
+class ValidationResult(StrEnum):
     """Stable conclusion of a validation run."""
 
     PASS = "PASS"
@@ -53,7 +53,7 @@ class ValidationResult(str, Enum):
     UNKNOWN = "UNKNOWN"
 
 
-class StepStatus(str, Enum):
+class StepStatus(StrEnum):
     """Status of a single validation step."""
 
     PENDING = "PENDING"
@@ -63,7 +63,7 @@ class StepStatus(str, Enum):
     SKIPPED = "SKIPPED"
 
 
-class FindingSeverity(str, Enum):
+class FindingSeverity(StrEnum):
     """Severity level of a validation finding."""
 
     ERROR = "ERROR"

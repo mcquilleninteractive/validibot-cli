@@ -74,7 +74,7 @@ pipx install validibot-cli
 
 ### Requirements
 
-- Python 3.10 or later
+- Python 3.11 or later
 - A running [Validibot](https://github.com/danielmcquillen/validibot) server
 
 ## Quick Start
