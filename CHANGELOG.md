@@ -18,6 +18,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Pin the `dev` extra's tools (pytest, pytest-cov, Ruff, mypy) to exact
   versions so local checks match CI.
 
+### Removed
+
+- Drop support for Python 3.10, which reached end of life in October 2026.
+  Typer, pydantic-settings and platformdirs have already stopped publishing
+  releases for it, so 3.10 installs were falling behind on fixes. The CLI now
+  requires Python 3.11 or later; on 3.10, pip keeps installing 0.3.2.
+
 ## [0.3.2] - 2026-07-29
 
 ### Added
